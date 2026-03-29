@@ -1,0 +1,478 @@
+{
+  "name": "Data",
+  "originalName": "data",
+  "path": "assets/data",
+  "type": "directory",
+  "createdAt": "2026-03-28T13:14:38.415Z",
+  "updatedAt": "2026-03-29T14:39:09.215Z",
+  "children": [
+    {
+      "name": "RealLife",
+      "originalName": "RealLife",
+      "path": "assets/data/RealLife",
+      "type": "directory",
+      "createdAt": "2026-03-29T03:36:32.230Z",
+      "updatedAt": "2026-03-29T14:36:38.949Z",
+      "children": [
+        {
+          "name": "GitaHindi",
+          "originalName": "GitaHindi",
+          "path": "assets/data/RealLife/GitaHindi",
+          "type": "directory",
+          "createdAt": "2025-12-20T03:24:27.331Z",
+          "updatedAt": "2026-03-29T07:33:54.239Z",
+          "children": [
+            {
+              "name": "Hindi1",
+              "originalName": "hindi1.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi1.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "5b6d83d2c78c5fd5ce7bc567d9187cb7",
+              "ext": ".mp3",
+              "size": 1659350,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi10",
+              "originalName": "hindi10.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi10.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "67b6d5ee8cb362e467b4c17a54396ad5",
+              "ext": ".mp3",
+              "size": 1565936,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi11",
+              "originalName": "hindi11.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi11.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "f00e304308598aad046f05a1f166fe9c",
+              "ext": ".mp3",
+              "size": 2729691,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi12",
+              "originalName": "hindi12.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi12.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "516dd9c982e54557664499e09f753752",
+              "ext": ".mp3",
+              "size": 875990,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi13",
+              "originalName": "hindi13.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi13.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "9f6f3e82720147c18551361aa930e07d",
+              "ext": ".mp3",
+              "size": 1504340,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi14",
+              "originalName": "hindi14.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi14.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "9b921f4a044f217aef2638c921704b4a",
+              "ext": ".mp3",
+              "size": 1094322,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi15",
+              "originalName": "hindi15.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi15.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "ac096ecca28f6beefada01a2ff2bc942",
+              "ext": ".mp3",
+              "size": 872542,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi16",
+              "originalName": "hindi16.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi16.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "aa92da87822628d5d127f14b02368398",
+              "ext": ".mp3",
+              "size": 946364,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi17",
+              "originalName": "hindi17.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi17.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "0c20b836c4b7027eb2ba66e7a1a810d0",
+              "ext": ".mp3",
+              "size": 1034292,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi18",
+              "originalName": "hindi18.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi18.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "7c4fd27c21b97a50ee898a6eda9ba2d2",
+              "ext": ".mp3",
+              "size": 2847399,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi2",
+              "originalName": "hindi2.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi2.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "efa5bc13f77c9b7768f3ae1aede824d5",
+              "ext": ".mp3",
+              "size": 3063380,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi3",
+              "originalName": "hindi3.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi3.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "f4f2eab90b979abceee445c43a8fc22f",
+              "ext": ".mp3",
+              "size": 1917649,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi4",
+              "originalName": "hindi4.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi4.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "8afb853a5e778a93788e308143c8340d",
+              "ext": ".mp3",
+              "size": 1868904,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi5",
+              "originalName": "hindi5.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi5.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "6f7f1119784d7f39b61277e7a3843ba8",
+              "ext": ".mp3",
+              "size": 1451833,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi6",
+              "originalName": "hindi6.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi6.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "0c436bb142625a4893c51502e6f71356",
+              "ext": ".mp3",
+              "size": 2107925,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi7",
+              "originalName": "hindi7.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi7.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "f2253ba80ffb0aa9ef8f5483d36d1427",
+              "ext": ".mp3",
+              "size": 1281306,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi8",
+              "originalName": "hindi8.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi8.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "c5832b4bcef668fc1be75ab9f80d3bf0",
+              "ext": ".mp3",
+              "size": 1244630,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi9",
+              "originalName": "hindi9.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi9.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "f6492113c5845fe6e54279c8a9ac47ed",
+              "ext": ".mp3",
+              "size": 1445407,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi Intro1",
+              "originalName": "hindi_intro1.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi_intro1.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "876bf768c40fab296d3fab0542614667",
+              "ext": ".mp3",
+              "size": 871131,
+              "category": "audio"
+            },
+            {
+              "name": "Hindi Intro2",
+              "originalName": "hindi_intro2.mp3",
+              "path": "assets/data/RealLife/GitaHindi/hindi_intro2.mp3",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "a31df20a690d3c27eb0e504ec19ae2c9",
+              "ext": ".mp3",
+              "size": 730070,
+              "category": "audio"
+            }
+          ]
+        },
+        {
+          "name": "ShreeRam",
+          "originalName": "ShreeRam.jpg",
+          "path": "assets/data/RealLife/ShreeRam.jpg",
+          "type": "file",
+          "createdAt": "2025-09-21T08:43:56.926Z",
+          "updatedAt": "2025-09-21T15:58:30.670Z",
+          "id": "5ef372021b3fa806434523533119f617",
+          "ext": ".jpg",
+          "size": 137103,
+          "category": "image"
+        },
+        {
+          "name": "Mds",
+          "originalName": "mds",
+          "path": "assets/data/RealLife/mds",
+          "type": "directory",
+          "createdAt": "2026-03-29T07:40:57.870Z",
+          "updatedAt": "2026-03-29T07:41:21.635Z",
+          "children": [
+            {
+              "name": "MaharishiPaniniAshtadhyayi",
+              "originalName": "maharishiPaniniAshtadhyayi.md",
+              "path": "assets/data/RealLife/mds/maharishiPaniniAshtadhyayi.md",
+              "type": "file",
+              "createdAt": "2025-12-08T17:45:13.187Z",
+              "updatedAt": "2025-12-08T17:48:17.716Z",
+              "id": "390e0930d4477026d1e53b785086b63f",
+              "ext": ".md",
+              "size": 17923,
+              "category": "text"
+            },
+            {
+              "name": "PatanjaliYogsutr",
+              "originalName": "patanjaliYogsutr.md",
+              "path": "assets/data/RealLife/mds/patanjaliYogsutr.md",
+              "type": "file",
+              "createdAt": "2025-12-07T16:09:12.993Z",
+              "updatedAt": "2025-12-07T16:47:56.361Z",
+              "id": "bac7eb550c63248deae54728ec056744",
+              "ext": ".md",
+              "size": 289480,
+              "category": "text"
+            },
+            {
+              "name": "ShreemadBhagwadGeeta",
+              "originalName": "shreemadBhagwadGeeta.md",
+              "path": "assets/data/RealLife/mds/shreemadBhagwadGeeta.md",
+              "type": "file",
+              "createdAt": "2025-12-08T17:19:43.083Z",
+              "updatedAt": "2025-12-08T17:22:01.038Z",
+              "id": "72bd5e2e55f6393ff311e9d3a8cd798b",
+              "ext": ".md",
+              "size": 1605073,
+              "category": "text"
+            },
+            {
+              "name": "TimeTable",
+              "originalName": "timeTable.md",
+              "path": "assets/data/RealLife/mds/timeTable.md",
+              "type": "file",
+              "createdAt": "2025-12-07T16:03:06.539Z",
+              "updatedAt": "2025-12-07T16:03:06.578Z",
+              "id": "4ddb2f52da2814a1f551a5f838beff8e",
+              "ext": ".md",
+              "size": 11515,
+              "category": "text"
+            },
+            {
+              "name": "VedicMath",
+              "originalName": "vedicMath.md",
+              "path": "assets/data/RealLife/mds/vedicMath.md",
+              "type": "file",
+              "createdAt": "2025-12-08T17:36:45.389Z",
+              "updatedAt": "2025-12-08T17:48:17.666Z",
+              "id": "05337c488d6150069c551e374b36b6b3",
+              "ext": ".md",
+              "size": 31467,
+              "category": "text"
+            },
+            {
+              "name": "VigyanBharvTantar",
+              "originalName": "vigyanBharvTantar.md",
+              "path": "assets/data/RealLife/mds/vigyanBharvTantar.md",
+              "type": "file",
+              "createdAt": "2025-12-07T16:54:02.164Z",
+              "updatedAt": "2025-12-07T17:46:40.391Z",
+              "id": "2cc4f5d5337c4805328c0065a895898b",
+              "ext": ".md",
+              "size": 259013,
+              "category": "text"
+            }
+          ]
+        },
+        {
+          "name": "Pdfs",
+          "originalName": "pdfs",
+          "path": "assets/data/RealLife/pdfs",
+          "type": "directory",
+          "createdAt": "2026-03-29T04:25:12.856Z",
+          "updatedAt": "2026-03-29T07:41:26.963Z",
+          "children": [
+            {
+              "name": "1762147213519 Ashtavakra Gita Sanskrit Hindi",
+              "originalName": "1762147213519-Ashtavakra-Gita-Sanskrit-Hindi.pdf",
+              "path": "assets/data/RealLife/pdfs/1762147213519-Ashtavakra-Gita-Sanskrit-Hindi.pdf",
+              "type": "file",
+              "createdAt": "2025-11-03T05:20:13.520Z",
+              "updatedAt": "2025-11-03T05:20:13.611Z",
+              "id": "d483bd4ecebbb32839ca94af31d6dc72",
+              "ext": ".pdf",
+              "size": 19578579,
+              "category": "document"
+            },
+            {
+              "name": "1762147213610 Astavakra",
+              "originalName": "1762147213610-astavakra.pdf",
+              "path": "assets/data/RealLife/pdfs/1762147213610-astavakra.pdf",
+              "type": "file",
+              "createdAt": "2025-11-03T05:20:13.611Z",
+              "updatedAt": "2025-11-03T05:20:13.631Z",
+              "id": "1b671670d6ec99049f0c4e85d22e8493",
+              "ext": ".pdf",
+              "size": 11076213,
+              "category": "document"
+            },
+            {
+              "name": "1762147213630 Face Reading Jyotish Astrology Hindi Sanskrit",
+              "originalName": "1762147213630-Face-Reading-Jyotish-Astrology-Hindi-Sanskrit.pdf",
+              "path": "assets/data/RealLife/pdfs/1762147213630-Face-Reading-Jyotish-Astrology-Hindi-Sanskrit.pdf",
+              "type": "file",
+              "createdAt": "2025-11-03T05:20:13.631Z",
+              "updatedAt": "2025-11-03T05:20:13.656Z",
+              "id": "8d5d5f8cf6a5c59a2ab4389d14344aa0",
+              "ext": ".pdf",
+              "size": 11932146,
+              "category": "document"
+            },
+            {
+              "name": "Gita Hindi Torrent",
+              "originalName": "gita hindi_torrent.txt",
+              "path": "assets/data/RealLife/pdfs/gita hindi_torrent.txt",
+              "type": "file",
+              "createdAt": "2025-12-20T03:23:16.000Z",
+              "updatedAt": "2025-12-20T03:23:16.000Z",
+              "id": "47e1c333a9c23a381a39372e7101342a",
+              "ext": ".txt",
+              "size": 637,
+              "category": "text"
+            }
+          ]
+        },
+        {
+          "name": "Photos",
+          "originalName": "photos",
+          "path": "assets/data/RealLife/photos",
+          "type": "directory",
+          "createdAt": "2026-03-29T03:36:47.455Z",
+          "updatedAt": "2026-03-29T05:14:15.307Z",
+          "children": [
+            {
+              "name": "1773925253877",
+              "originalName": "1773925253877.jpeg",
+              "path": "assets/data/RealLife/photos/1773925253877.jpeg",
+              "type": "file",
+              "createdAt": "2026-03-21T16:51:48.923Z",
+              "updatedAt": "2026-03-21T16:51:48.923Z",
+              "id": "0585efa4c4b8ccbaa3b1bbd5d4f1bcd1",
+              "ext": ".jpeg",
+              "size": 291070,
+              "category": "image"
+            },
+            {
+              "name": "AiAgent",
+              "originalName": "aiAgent.gif",
+              "path": "assets/data/RealLife/photos/aiAgent.gif",
+              "type": "file",
+              "createdAt": "2026-03-14T07:45:58.802Z",
+              "updatedAt": "2026-03-14T07:45:59.094Z",
+              "id": "fffff96e1a799114719584b1771b5f30",
+              "ext": ".gif",
+              "size": 2381170,
+              "category": "image"
+            }
+          ]
+        },
+        {
+          "name": "Texts",
+          "originalName": "texts",
+          "path": "assets/data/RealLife/texts",
+          "type": "directory",
+          "createdAt": "2026-03-29T08:41:51.022Z",
+          "updatedAt": "2026-03-29T14:36:38.950Z",
+          "children": [
+            {
+              "name": "VigyanBharvTantar",
+              "originalName": "vigyanBharvTantar.txt",
+              "path": "assets/data/RealLife/texts/vigyanBharvTantar.txt",
+              "type": "file",
+              "createdAt": "2025-12-07T16:54:02.164Z",
+              "updatedAt": "2025-12-07T17:46:40.391Z",
+              "id": "54359eb0c3b3e74f2110c1edb3fc195e",
+              "ext": ".txt",
+              "size": 259013,
+              "category": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

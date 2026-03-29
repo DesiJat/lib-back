@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeLibrary - The Digital Sanctuary</title>
+    <script src="assets/js/libs/tailwindcss.js"></script>
+    <link href="assets/css/fonts.css" rel="stylesheet" />
+    <link href="assets/css/icons.css" rel="stylesheet" />
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('siteTheme') || 'light';
+            document.documentElement.className = savedTheme;
+        })();
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* E-Paper Theme Overrides */
+        html.e-paper body {
+            background-color: #F4ECD8 !important;
+            color: #5C4033 !important;
+        }
+        html.e-paper .bg-surface, html.e-paper .bg-surface-container-lowest, html.e-paper .bg-surface-container-low, html.e-paper .bg-surface-container, html.e-paper .bg-surface-container-high {
+            background-color: #EFE4CC !important;
+            border-color: rgba(92, 64, 51, 0.1);
+        }
+        html.e-paper header {
+            background-color: rgba(244, 236, 216, 0.9) !important;
+        }
+        html.e-paper .text-primary, html.e-paper .text-on-surface, html.e-paper .text-on-surface-variant {
+            color: #4A332A !important;
+        }
+        html.e-paper .bg-primary {
+            background-color: #4A332A !important;
+            color: #F4ECD8 !important;
+        }
+        html.e-paper .text-on-primary {
+            color: #F4ECD8 !important;
+        }
+        html.e-paper input {
+            background-color: #E8DCC4 !important;
+            color: #4A332A !important;
+        }
+        html.e-paper .bg-error-container { background-color: #E8DCC4 !important; }
+        html.e-paper .text-error { color: #8B0000 !important; }
+
+        .glass-dock {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .content-card {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .content-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(26, 28, 28, 0.08);
+            /* Ambient shadow */
+        }
+
+        /* No-line rule enforcement */
+        *,
+        ::before,
+        ::after {
+            border-width: 0;
+            border-style: solid;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#091426",
+                        "primary-container": "#1e293b",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#45474c",
+                        "secondary-container": "#d3e2ed",
+                        "on-secondary-container": "#56656e",
+                        "outline-variant": "#c5c6cd"
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "md": "0.75rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "px": "1px",
+                        "2": "0.7rem",
+                        "3": "1rem",
+                        "4": "1.4rem",
+                        "8": "2.8rem"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body
+    class="bg-surface text-on-surface font-body selection:bg-secondary-container transition-colors duration-500 min-h-screen">
+
+    <!-- Top Navigation -->
+    <header
+        class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-primary/80 backdrop-blur-xl flex justify-between items-center px-6 py-4">
+        <div class="flex items-center gap-4">
+            <h1 class="text-3xl font-headline font-bold text-primary dark:text-surface tracking-tighter">LifeLibrary
+            </h1>
+        </div>
+        <div class="flex-1 max-w-xl mx-8 hidden md:block">
+            <div class="relative group">
+                <span
+                    class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span>
+                <input id="searchInput"
+                    class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant rounded-md py-3 pl-12 pr-4 focus:bg-surface-container-lowest focus:ring-0 focus:outline-none transition-all duration-300"
+                    style="box-shadow: inset 0 0 0 1px rgba(197, 198, 205, 0.15);" placeholder="Search the sanctuary..."
+                    type="text" />
+            </div>
+        </div>
+        <div class="flex items-center gap-4">
+            <button id="themeToggle" class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+                <span class="material-symbols-outlined">light_mode</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-32 pb-40 px-6 max-w-7xl mx-auto min-h-screen">
+        <div class="mb-12">
+            <h2
+                class="text-5xl md:text-6xl font-headline font-extrabold tracking-[ -0.02em ] text-primary leading-tight mt-8 mb-3">
+                Your Digital Desk
+            </h2>
+            <p class="text-on-surface-variant font-medium text-lg max-w-2xl">A curated space for deep focus and
+                thoughtful reading. Explore the volumes below.</p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-8 lg:gap-12">
+            <!-- Sidebar for Categories -->
+            <aside class="md:w-56 shrink-0 relative">
+                <div class="sticky top-32">
+                    <h3 class="text-xs font-label uppercase tracking-widest text-on-surface-variant mb-4 pl-4">Collections</h3>
+                    <ul id="categoryList" class="space-y-1">
+                        <!-- Categories injected here by JS -->
+                        <li class="h-10 bg-surface-container animate-pulse rounded-lg"></li>
+                        <li class="h-10 bg-surface-container animate-pulse rounded-lg opacity-80"></li>
+                        <li class="h-10 bg-surface-container animate-pulse rounded-lg opacity-60"></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Library Grid Area -->
+            <div class="flex-1">
+                <!-- Breadcrumbs -->
+                <nav id="breadcrumbs" class="flex items-center gap-2 mb-6 text-sm font-medium text-on-surface-variant flex-wrap">
+                    <!-- Injected by JS -->
+                </nav>
+
+                <div id="libraryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Cards will be injected here by JS -->
+                </div>
+            </div>
+    </main>
+
+    <!-- Script -->
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

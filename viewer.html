@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>LifeLibrary - Universal Reader</title>
+    <script src="assets/js/libs/tailwindcss.js"></script>
+    <link href="assets/css/fonts.css" rel="stylesheet"/>
+    <link href="assets/css/icons.css" rel="stylesheet"/>
+    <script src="assets/js/libs/marked.min.js"></script>
+    <!-- Offline PDF Flipbook Libraries -->
+    <script src="assets/js/libs/pdf.min.js"></script>
+    <script>
+        // Use local worker script for pdf.js
+        if (window['pdfjs-dist/build/pdf']) {
+            window.pdfjsLib = window['pdfjs-dist/build/pdf'];
+        }
+        if (window.pdfjsLib) {
+            window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/js/libs/pdf.worker.min.js';
+        }
+    </script>
+    <script src="assets/js/libs/page-flip.browser.js"></script>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('siteTheme') || 'light';
+            document.documentElement.className = savedTheme;
+        })();
+
+        // Google Translate Init
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'hi,en,pa',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <style>
+        /* Google Translate Widget Styling */
+        iframe.goog-te-banner-frame { display: none !important; }
+        body { top: 0px !important; }
+        .goog-te-gadget-simple {
+            background-color: transparent !important;
+            border: none !important;
+            font-size: 0.8rem !important;
+            display: flex !important;
+            align-items: center !important;
+            gap: 4px !important;
+            padding: 4px 8px !important;
+            border-radius: 9999px !important;
+            cursor: pointer;
+        }
+        .goog-te-gadget-simple:hover {
+            background-color: rgba(0,0,0,0.05) !important;
+        }
+        .goog-te-gadget-simple img { display: none !important; }
+        .goog-te-menu-value { color: inherit !important; font-family: inherit !important; margin: 0 !important; font-weight: 500; }
+        .skiptranslate.goog-te-gadget { display: inline-flex; align-items: center; }
+        .goog-te-gadget-simple span { border-left: none !important; }
+        
+        /* On mobile, hide all text labels and show a globe icon */
+        @media (max-width: 640px) {
+            .goog-te-gadget-simple {
+                padding: 4px !important;
+                border-radius: 50% !important;
+                width: 36px !important;
+                height: 36px !important;
+                justify-content: center !important;
+                background-color: var(--surface-container-low) !important;
+            }
+            .goog-te-menu-value span, .goog-te-menu-value { 
+                display: none !important; 
+            }
+            .goog-te-gadget-simple::before {
+                content: '\e894'; /* globe icon */
+                font-family: 'Material Symbols Outlined';
+                font-size: 1.25rem !important;
+                color: var(--on-surface-variant) !important;
+                display: block !important;
+                visibility: visible !important;
+            }
+            #google_translate_element { margin-left: auto; }
+        }
+        
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* E-Paper Theme Overrides */
+        html.e-paper body, html.e-paper #viewerContainer {
+            background-color: #F4ECD8 !important;
+            color: #5C4033 !important;
+        }
+        html.e-paper .bg-surface, html.e-paper .bg-surface-container-lowest, html.e-paper .bg-surface-container-low, html.e-paper .bg-surface-container, html.e-paper .bg-surface-container-high {
+            background-color: #EFE4CC !important;
+            border-color: rgba(92, 64, 51, 0.1);
+        }
+        html.e-paper header {
+            background-color: rgba(244, 236, 216, 0.9) !important;
+        }
+        html.e-paper .text-primary, html.e-paper .text-on-surface, html.e-paper .text-on-surface-variant {
+            color: #4A332A !important;
+        }
+        html.e-paper .bg-primary {
+            background-color: #4A332A !important;
+            color: #F4ECD8 !important;
+        }
+        html.e-paper .text-on-primary {
+            color: #F4ECD8 !important;
+        }
+        html.e-paper .bg-error-container { background-color: #E8DCC4 !important; }
+        html.e-paper .text-error { color: #8B0000 !important; }
+        html.e-paper .prose * { color: #4A332A !important; }
+        .content-card {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Hide Number Input Arrows */
+        input[type=number]::-webkit-inner-spin-button, 
+        input[type=number]::-webkit-outer-spin-button { 
+            -webkit-appearance: none; 
+            margin: 0; 
+        }
+        input[type=number] {
+            -moz-appearance: textfield;
+            appearance: textfield;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#091426",
+                        "primary-container": "#1e293b",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#45474c",
+                        "secondary-container": "#d3e2ed",
+                        "on-secondary-container": "#56656e",
+                        "outline-variant": "#c5c6cd"
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen transition-colors duration-500">
+    
+    <!-- Top Navigation -->
+    <header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-primary/80 backdrop-blur-xl px-4 md:px-6 py-3 flex flex-wrap sm:flex-nowrap justify-between items-center shadow-sm gap-2 md:gap-4 transition-colors">
+        <div class="flex items-center gap-2 md:gap-4 min-w-0">
+            <a href="index.html" class="p-2 shrink-0 hover:bg-surface-container-low rounded-full transition-colors flex items-center dark:hover:bg-primary-container">
+                <span class="material-symbols-outlined text-primary dark:text-surface">arrow_back</span>
+            </a>
+            <h1 id="viewerTitle" class="text-lg md:text-xl font-headline font-bold text-primary dark:text-surface tracking-tighter truncate hidden sm:block max-w-[150px] md:max-w-xs xl:max-w-md">Loading...</h1>
+        </div>
+        
+        <!-- Responsive Reader Toolbar (PDF, MD, TXT) -->
+        <div id="readerToolbar" class="hidden flex-1 flex-row justify-center sm:justify-start md:justify-center items-center gap-1 md:gap-4 ml-0 sm:ml-2 sm:pl-4 sm:border-l border-outline-variant transition-all">
+            <div class="flex items-center gap-0.5 md:gap-1 shrink-0 bg-surface-container-low md:bg-transparent rounded-lg p-0.5 md:p-0">
+                <button id="readerPrev" class="p-1 md:p-2 hover:bg-surface-container rounded-full transition-colors flex items-center"><span class="material-symbols-outlined text-[1.1rem] md:text-base">chevron_left</span></button>
+                <div class="flex items-center gap-1 px-0.5">
+                    <input id="readerPageInp" type="number" class="w-8 md:w-14 h-7 md:h-8 text-center text-xs md:text-sm bg-surface-container-lowest border border-outline-variant rounded p-0 text-on-surface focus:ring-1 focus:ring-primary" min="1"/>
+                    <span class="text-[0.6rem] md:text-sm text-on-surface-variant font-medium whitespace-nowrap">/ <span id="readerTotalPages">0</span></span>
+                </div>
+                <button id="readerNext" class="p-1 md:p-2 hover:bg-surface-container rounded-full transition-colors flex items-center"><span class="material-symbols-outlined text-[1.1rem] md:text-base">chevron_right</span></button>
+            </div>
+            
+            <div class="relative w-full max-w-[80px] sm:max-w-[140px] md:max-w-[200px] shrink-1">
+                <input id="readerSearch" type="text" placeholder="Search..." class="w-full h-8 px-2 md:px-3 pr-6 md:pr-8 text-[0.65rem] md:text-sm bg-surface-container-lowest border border-outline-variant rounded-full text-on-surface shadow-inner focus:ring-1 focus:outline-none focus:border-primary transition-all placeholder:text-on-surface-variant/60" />
+                <button id="readerSearchBtn" class="absolute right-1 top-1/2 -translate-y-1/2 p-1 text-on-surface-variant hover:text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[0.9rem] md:text-[1.1rem]">search</span></button>
+            </div>
+        </div>
+    </div>
+    <div class="flex items-center gap-1 md:gap-2 shrink-0">
+        <!-- Google Translate Widget -->
+        <div id="google_translate_element" class="hidden xs:block"></div>
+        
+        <button id="themeToggle" class="p-1.5 md:p-2 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center bg-surface-container-low rounded-full">
+            <span class="material-symbols-outlined text-[1.1rem] md:text-base">light_mode</span>
+        </button>
+    </div>
+    </header>
+
+    <!-- Main Content Injection Area -->
+    <main class="pt-[88px] sm:pt-20 pb-12 px-2 md:px-8 max-w-6xl mx-auto min-h-screen flex flex-col justify-center" id="viewerContainer">
+        <!-- Content will be injected here by viewer.js -->
+        <div class="text-center w-full py-20 flex justify-center items-center h-[50vh]">
+            <span class="material-symbols-outlined text-surface-container-highest text-6xl animate-pulse">hourglass_empty</span>
+        </div>
+    </main>
+
+    <script src="assets/js/viewer.js"></script>
+</body>
+</html>
